@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MAS · Páginas web, sistemas y apps a medida</title>
+<meta name="description" content="Páginas web, tiendas online, sistemas a medida, apps y automatizaciones para tu negocio. Contame qué necesitás y te paso presupuesto.">
+<meta name="theme-color" content="#2E5F63">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@1&family=Space+Grotesk:wght@600;700&family=Fredoka:wght@600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--pe:#2E5F63;--pe2:#2E6E73;--te:#E08A5B;--la:#8C7BB8;--cr:#FBF7F2;--ink:#1f2b2b;--sub:#4A5655;--line:#e7e1d8;--card:#fff}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cr);color:var(--ink);font:17px/1.6 "Plus Jakarta Sans",system-ui,sans-serif}
+a{color:inherit}
+h1,h2,h3{font-family:"Bricolage Grotesque",sans-serif;line-height:1.15;margin:0}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+/* letras según lo que muestra */
+.f-web{font-family:"Bricolage Grotesque",sans-serif!important;font-weight:800!important;letter-spacing:-.02em}
+.f-sis{font-family:"Space Grotesk",sans-serif!important;font-weight:700!important;letter-spacing:-.01em}
+.f-app{font-family:Fredoka,sans-serif!important;font-weight:600!important}
+.f-aut{font-family:"JetBrains Mono",monospace!important;font-weight:700!important;letter-spacing:-.02em}
+.serif{font-family:"Instrument Serif",serif;font-style:italic;font-weight:400;color:var(--te);letter-spacing:0}
+.eti,.paso::before,.pill{font-family:"JetBrains Mono",monospace!important}
+/* barra */
+nav{position:sticky;top:0;z-index:10;background:rgba(251,247,242,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.marca{display:flex;align-items:center;gap:10px;text-decoration:none;font:600 22px "Bricolage Grotesque",sans-serif;color:var(--pe);letter-spacing:.06em}
+.marca svg{width:34px;height:34px}
+nav .links{display:flex;gap:22px;align-items:center;font-weight:600;font-size:15px}
+nav .links a{text-decoration:none;color:var(--sub)}
+nav .links a:hover{color:var(--pe)}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--pe);color:#fff!important;text-decoration:none;border:0;border-radius:10px;padding:12px 20px;font:600 16px "Bricolage Grotesque",sans-serif;cursor:pointer}
+.btn:hover{background:#244d50}
+.btn.sec{background:transparent;color:var(--pe)!important;border:1.5px solid var(--pe)}
+.btn.sec:hover{background:rgba(46,95,99,.07)}
+nav .btn{padding:9px 16px;font-size:15px}
+/* portada */
+.hero{padding:72px 0 64px;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}
+.eti{display:inline-block;font:600 13px "Bricolage Grotesque",sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--te);margin-bottom:14px}
+.hero h1{font-size:clamp(38px,5.6vw,64px);font-weight:800;letter-spacing:-.02em;color:var(--pe)}
+.hero p{font-size:19px;color:var(--sub);margin:18px 0 28px;max-width:34em}
+.hero .acc{display:flex;gap:12px;flex-wrap:wrap}
+.circ{position:relative;aspect-ratio:1;max-width:400px;width:100%;justify-self:center}
+.circ span{position:absolute;width:58%;aspect-ratio:1;border-radius:50%;opacity:.88}
+.circ b{position:absolute;transform:translate(-50%,-50%);color:#fff;font:600 clamp(14px,1.6vw,17px) "Bricolage Grotesque",sans-serif;letter-spacing:.02em;white-space:nowrap}
+.circ .l1{left:50%;top:30%}.circ .l2{left:30%;top:68%}.circ .l3{left:70%;top:68%}
+.circ .c1{background:var(--pe2);left:21%;top:4%}
+.circ .c2{background:var(--te);left:4%;top:36%}
+.circ .c3{background:var(--la);left:38%;top:36%}
+/* secciones */
+section{padding:72px 0}
+.tit{max-width:640px;margin-bottom:36px}
+.tit h2{font-size:clamp(30px,3.8vw,44px);font-weight:800;letter-spacing:-.015em;color:var(--pe)}
+.tit p{color:var(--sub);margin:10px 0 0}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:26px}
+.card h3{font-size:22px;font-weight:700;margin:14px 0 8px}
+.card p{margin:0 0 12px;color:var(--sub)}
+.card ul{margin:0;padding-left:20px;color:var(--sub);font-size:16px}
+.card li{margin-bottom:4px}
+.ico{width:46px;height:46px;border-radius:12px;display:flex;align-items:center;justify-content:center}
+.ico svg{width:24px;height:24px;fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.i1{background:var(--pe2)}.i2{background:var(--te)}.i3{background:var(--la)}.i4{background:var(--pe)}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.pasos{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;counter-reset:p}
+.paso{position:relative;padding-top:52px}
+.paso::before{counter-increment:p;content:counter(p);position:absolute;top:0;left:0;width:38px;height:38px;border-radius:50%;background:var(--cr);border:1.5px solid var(--pe);color:var(--pe);font:600 17px "Bricolage Grotesque",sans-serif;display:flex;align-items:center;justify-content:center}
+.paso h3{font-size:20px;font-weight:700;margin-bottom:6px}
+.paso p{margin:0;color:var(--sub);font-size:16px}
+.apps{display:grid;grid-template-columns:1fr;gap:18px;max-width:620px}
+.app{display:flex;gap:18px;align-items:flex-start}
+.app .logo{flex:none;width:64px;height:64px;border-radius:16px;background:var(--pe);display:flex;align-items:center;justify-content:center}
+.app .logo svg{width:44px;height:44px}
+.pill{display:inline-block;font:600 12px "Bricolage Grotesque",sans-serif;letter-spacing:.06em;text-transform:uppercase;padding:4px 10px;border-radius:99px;background:rgba(224,138,91,.15);color:#a85a2f;margin-bottom:8px}
+.pill.ok{background:rgba(46,110,115,.12);color:var(--pe)}
+.app a{font-weight:700;color:var(--pe)}
+/* formulario */
+.contacto .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:40px;align-items:start}
+.contacto .datos{position:sticky;top:90px}.contacto .datos p{color:var(--sub)}
+.contacto .datos .linea{display:flex;gap:12px;align-items:center;margin:14px 0;font-weight:600}
+.contacto .datos .linea svg{width:22px;height:22px;fill:none;stroke:var(--pe);stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+form{background:#fff;border:1px solid var(--line);border-radius:16px;padding:26px}
+label{display:block;font-weight:700;font-size:15px;margin:0 0 6px}
+label .op{font-weight:400;color:var(--sub)}
+.f{margin-bottom:16px}
+input,select,textarea{width:100%;font:16px "Plus Jakarta Sans",sans-serif;color:var(--ink);background:var(--cr);border:1px solid var(--line);border-radius:10px;padding:11px 12px}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--pe2);outline-offset:1px;background:#fff}
+textarea{min-height:120px;resize:vertical}
+.f2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips input{display:none}
+.chips label{font-weight:600;font-size:15px;margin:0;padding:8px 14px;border:1.5px solid var(--line);border-radius:99px;cursor:pointer;background:var(--cr)}
+.chips input:checked+label{border-color:var(--pe);background:var(--pe);color:#fff}
+.err{color:#b4472a;font-weight:600;font-size:15px;min-height:22px;margin:4px 0 8px}
+form .btn{width:100%;justify-content:center;height:50px;font-size:17px}
+.nota{font-size:14px;color:var(--sub);text-align:center;margin:12px 0 0}
+footer{padding:32px 0;color:var(--sub);font-size:15px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media (max-width:860px){
+  nav .links a:not(.btn){display:none}
+  .hero{padding:44px 0}
+  .hero .wrap,.contacto .wrap{grid-template-columns:1fr}
+  .circ{max-width:280px}
+  .grid,.apps{grid-template-columns:1fr}
+  .pasos{grid-template-columns:1fr 1fr}
+  section{padding:52px 0}
+}
+@media (max-width:520px){.pasos,.f2{grid-template-columns:1fr}}
+
+/* --- vuelta de rosca --- */
+.hero::before,.hero::after{content:"";position:absolute;border-radius:50%;filter:blur(70px);opacity:.35;z-index:-1}
+.hero::before{width:420px;height:420px;background:var(--te);right:-120px;top:-140px}
+.hero::after{width:360px;height:360px;background:var(--la);left:-140px;bottom:-160px;opacity:.25}
+.hero{isolation:isolate}
+.circ span{transition:transform .4s ease;animation:flota 7s ease-in-out infinite}
+.circ .c2{animation-delay:-2.3s}.circ .c3{animation-delay:-4.6s}
+.circ:hover .c1{transform:translateY(-10px)}.circ:hover .c2{transform:translate(-10px,8px)}.circ:hover .c3{transform:translate(10px,8px)}
+@keyframes flota{0%,100%{translate:0 0}50%{translate:0 -10px}}
+.card{transition:transform .25s ease,box-shadow .25s ease;border-top:4px solid var(--acc,var(--pe))}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(46,95,99,.12)}
+.grid .card:nth-child(1){--acc:var(--pe2)}.grid .card:nth-child(2){--acc:var(--te)}.grid .card:nth-child(3){--acc:var(--la)}.grid .card:nth-child(4){--acc:var(--pe)}
+#como.alt{background:var(--pe);border:0;color:#fff;position:relative;overflow:hidden}
+#como .tit h2{color:#fff}#como .tit p,#como .paso p{color:rgba(255,255,255,.78)}
+#como .paso::before{background:transparent;border-color:var(--te);color:var(--te)}
+#como::after{content:"";position:absolute;width:380px;height:380px;border-radius:50%;border:60px solid rgba(255,255,255,.05);right:-120px;bottom:-160px}
+form{box-shadow:0 18px 40px rgba(46,95,99,.10)}
+@media (prefers-reduced-motion:reduce){.circ span{animation:none}}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <a class="marca" href="#"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="35" r="24" fill="#2E6E73" fill-opacity=".9"/><circle cx="33" cy="61" r="24" fill="#E08A5B" fill-opacity=".9"/><circle cx="67" cy="61" r="24" fill="#8C7BB8" fill-opacity=".9"/></svg>MAS</a>
+  <div class="links"><a href="#servicios">Qué hago</a><a href="#como">Cómo trabajo</a><a href="#apps">Apps</a><a class="btn" href="#contacto">Pedí presupuesto</a></div>
+</div></nav>
+
+<header class="hero"><div class="wrap">
+  <div>
+    <span class="eti">Páginas web · Sistemas · Apps</span>
+    <h1>La herramienta que tu negocio necesita, hecha <span class="serif">a tu medida</span></h1>
+    <p>Armo páginas web, tiendas online, sistemas y automatizaciones para que vendas más y pierdas menos tiempo. Me contás qué necesitás y te paso un presupuesto sin compromiso.</p>
+    <div class="acc"><a class="btn" href="#contacto">Pedí tu presupuesto</a><a class="btn sec" href="#servicios">Ver qué hago</a></div>
+  </div>
+  <div class="circ" aria-hidden="true"><span class="c1"></span><span class="c2"></span><span class="c3"></span><b class="l1 f-app">Apps</b><b class="l2 f-web">Web</b><b class="l3 f-sis">Sistemas</b></div>
+</div></header>
+
+<section id="servicios"><div class="wrap">
+  <div class="tit"><h2>Qué puedo hacer <span class="serif">por vos</span></h2><p>Desde una página para mostrar tu emprendimiento hasta un sistema completo para manejar tu negocio.</p></div>
+  <div class="grid">
+    <div class="card"><div class="ico i1"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 8h18M8 21h8M12 18v3"/></svg></div>
+      <h3 class="f-web">Páginas web y tiendas online</h3><p>Tu negocio en internet, que se vea bien en el celular y que te escriban.</p>
+      <ul><li>Página para tu emprendimiento o profesión</li><li>Catálogo de productos con pedido por WhatsApp</li><li>Tienda online con pagos</li><li>Dominio propio (tunegocio.com.ar)</li></ul></div>
+    <div class="card"><div class="ico i2"><svg viewBox="0 0 24 24"><path d="M4 5h16v14H4zM4 10h16M9 10v9"/></svg></div>
+      <h3 class="f-sis">Sistemas a medida</h3><p>Dejá el papel y el Excel desordenado. Todo en un solo lugar, desde la compu o el celular.</p>
+      <ul><li>Turnos y agenda</li><li>Fichas de clientes o pacientes</li><li>Stock, pedidos y ventas</li><li>Paneles con los números de tu negocio</li></ul></div>
+    <div class="card"><div class="ico i3"><svg viewBox="0 0 24 24"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></div>
+      <h3 class="f-app">Apps por abono mensual</h3><p>Sistemas ya listos para usar, con soporte y mejoras incluidas. Sin instalar nada.</p>
+      <ul><li>MAS Consultorios, para profesionales de la salud</li><li>Funcionan en compu, tablet y celular</li><li>Tus datos quedan en tu cuenta</li></ul></div>
+    <div class="card"><div class="ico i4"><svg viewBox="0 0 24 24"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="3"/></svg></div>
+      <h3 class="f-aut">Automatizaciones</h3><p>Lo que hoy hacés a mano todos los días, que se haga solo.</p>
+      <ul><li>Reportes y planillas que se arman solos</li><li>Avisos automáticos por WhatsApp o mail</li><li>Conectar sistemas que hoy no se hablan</li></ul></div>
+  </div>
+</div></section>
+
+<section id="como" class="alt"><div class="wrap">
+  <div class="tit"><h2>Cómo trabajo</h2><p>Simple y sin vueltas, de principio a fin.</p></div>
+  <div class="pasos">
+    <div class="paso"><h3>Me contás</h3><p>Qué necesitás, cómo trabajás hoy y qué te gustaría cambiar.</p></div>
+    <div class="paso"><h3>Te paso presupuesto</h3><p>Con lo que incluye, el precio y el tiempo de entrega. Sin compromiso.</p></div>
+    <div class="paso"><h3>Lo armo con vos</h3><p>Te voy mostrando avances para que lo pruebes y opines.</p></div>
+    <div class="paso"><h3>Te acompaño</h3><p>Te explico cómo usarlo y quedo para lo que necesites después.</p></div>
+  </div>
+</div></section>
+
+<section id="apps"><div class="wrap">
+  <div class="tit"><h2>Mis apps</h2><p>Sistemas propios que ya están funcionando, listos para usar.</p></div>
+  <div class="apps">
+    <div class="card app"><div class="logo"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="35" r="24" fill="#2E6E73"/><circle cx="33" cy="61" r="24" fill="#E08A5B" fill-opacity=".9"/><circle cx="67" cy="61" r="24" fill="#8C7BB8" fill-opacity=".9"/></svg></div>
+      <div><span class="pill ok">Disponible</span><h3 class="f-app">MAS Consultorios</h3><p>Pacientes, historia clínica, sesiones, turnos, obras sociales y avisos, para fonoaudiólogas, psicopedagogas, psicólogas y otros profesionales.</p><a href="#contacto" onclick="elegir('MAS Consultorios')">Quiero probarlo →</a></div></div>
+  </div>
+</div></section>
+
+<section id="contacto" class="contacto alt"><div class="wrap">
+  <div class="datos">
+    <div class="tit" style="margin-bottom:18px"><h2>Pedí tu <span class="serif">presupuesto</span></h2></div>
+    <p>Completá estos datos y se abre WhatsApp con tu consulta lista para mandar. Te respondo lo antes posible.</p>
+    <div class="linea"><svg viewBox="0 0 24 24"><path d="M21 12a9 9 0 0 1-13.3 7.9L3 21l1.2-4.5A9 9 0 1 1 21 12z"/></svg><a href="https://wa.me/5493513107481" target="_blank" rel="noopener">351 310-7481</a></div>
+    <div class="linea"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><a href="mailto:soporte@mas-web.com.ar">soporte@mas-web.com.ar</a></div>
+    <div class="linea"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>Lunes a viernes de 9 a 18 h · Sábados de 9 a 12 h</span></div>
+  </div>
+  <form id="form" onsubmit="return enviar(event)" novalidate>
+    <div class="f2">
+      <div class="f"><label for="nom">Tu nombre</label><input id="nom" autocomplete="name"></div>
+      <div class="f"><label for="neg">Negocio o profesión <span class="op">(opcional)</span></label><input id="neg" autocomplete="organization"></div>
+    </div>
+    <div class="f"><label>¿Qué necesitás?</label>
+      <div class="chips" id="tipos">
+        <input type="checkbox" id="t1" value="Página web o tienda"><label for="t1">Página web o tienda</label>
+        <input type="checkbox" id="t2" value="Sistema a medida"><label for="t2">Sistema a medida</label>
+        <input type="checkbox" id="t3" value="MAS Consultorios"><label for="t3">MAS Consultorios</label>
+        <input type="checkbox" id="t5" value="Automatización"><label for="t5">Automatización</label>
+        <input type="checkbox" id="t6" value="Otra cosa"><label for="t6">Otra cosa</label>
+      </div></div>
+    <div class="f"><label for="det">Contame un poco</label><textarea id="det" placeholder="Por ejemplo: tengo una tienda de ropa y quiero que los clientes vean el catálogo y me pidan por WhatsApp."></textarea></div>
+    <div class="f2">
+      <div class="f"><label for="pre">Presupuesto aproximado <span class="op">(opcional)</span></label>
+        <select id="pre"><option value="">Prefiero que me digas vos</option><option>Hasta $300.000</option><option>$300.000 a $800.000</option><option>Más de $800.000</option><option>Abono mensual</option></select></div>
+      <div class="f"><label for="cua">¿Para cuándo? <span class="op">(opcional)</span></label>
+        <select id="cua"><option value="">Sin apuro</option><option>Lo antes posible</option><option>Este mes</option><option>En 2 o 3 meses</option></select></div>
+    </div>
+    <div class="err" id="err" role="alert"></div>
+    <button class="btn" type="submit"><svg viewBox="0 0 24 24" style="width:20px;height:20px;fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round"><path d="M21 12a9 9 0 0 1-13.3 7.9L3 21l1.2-4.5A9 9 0 1 1 21 12z"/></svg>Enviar por WhatsApp</button>
+    <p class="nota">Tus datos solo se usan para responderte.</p>
+  </form>
+</div></section>
+
+<footer><div class="wrap"><span>© 2026 MAS · Córdoba, Argentina</span><a href="mailto:soporte@mas-web.com.ar">soporte@mas-web.com.ar</a></div></footer>
+
+<script>
+const WA='5493513107481';
+const $=id=>document.getElementById(id);
+function elegir(v){document.querySelectorAll('#tipos input').forEach(i=>{if(i.value===v)i.checked=true})}
+function enviar(e){e.preventDefault();
+  const nom=$('nom').value.trim(),neg=$('neg').value.trim(),det=$('det').value.trim(),
+        tipos=[...document.querySelectorAll('#tipos input:checked')].map(i=>i.value),pre=$('pre').value,cua=$('cua').value;
+  if(!nom){$('err').textContent='Poné tu nombre así sé con quién hablo.';$('nom').focus();return false}
+  if(!tipos.length&&!det){$('err').textContent='Elegí qué necesitás o contame un poco.';return false}
+  $('err').textContent='';
+  const l=['Hola! Vengo de mas-web.com.ar y quiero pedir un presupuesto.','','*Nombre:* '+nom];
+  if(neg)l.push('*Negocio o profesión:* '+neg);
+  if(tipos.length)l.push('*Necesito:* '+tipos.join(', '));
+  if(det)l.push('*Detalle:* '+det);
+  if(pre)l.push('*Presupuesto aproximado:* '+pre);
+  if(cua)l.push('*Para cuándo:* '+cua);
+  window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(l.join('\n')),'_blank','noopener');
+  return false}
+</script>
+</body>
+</html>
